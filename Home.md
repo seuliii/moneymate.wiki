@@ -11,6 +11,6 @@
 
 ## 현재 상태
 
-회원 인증, 거래 관리, 월별 통계, 모의 소비 리포트와 파트너 HTTP 연결 준비가 완료되어 [dev 브랜치](https://github.com/seuliii/moneymate/tree/dev)에 반영되었습니다. 실제 Python/LLM 구현과 연동 검증은 파트너 서비스 준비 후 진행합니다. 웹 개발 5단계 완료는 실제 AI 연동 완료를 뜻하지 않습니다.
+회원 인증, 거래 관리, 월별 통계, 모의 소비 리포트와 파트너 HTTP 연결 준비가 완료되어 [dev 브랜치](https://github.com/seuliii/moneymate/tree/dev)에 반영되었습니다. 파트너 FastAPI 스텁은 별도 브랜치에 준비되어 있으며 C# 연결 검증, 실제 LLM 구현과 배포는 남아 있습니다. 웹 개발 5단계 완료는 실제 AI 연동 완료를 뜻하지 않습니다.
 
 [로컬 실행 설명서](https://github.com/seuliii/moneymate/blob/dev/README.md)를 따라 각자의 개발 환경을 준비합니다. 비밀번호와 API 키는 GitHub에 올리지 않습니다.
