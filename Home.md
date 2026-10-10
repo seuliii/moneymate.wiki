@@ -8,6 +8,7 @@
 - [개발 현황](https://github.com/seuliii/moneymate/wiki/개발-현황): 완료 기능, 브랜치/PR, 검증 결과와 남은 작업.
 - [AI 분석 연동 안내](https://github.com/seuliii/moneymate/wiki/AI-분석-연동-안내): 파트너 계약 설명서, 요청/응답 JSON과 연동 확인 사항.
 - [파트너 분석 서비스](https://github.com/seuliii/moneymate/wiki/파트너-분석-서비스): Python 분석 API 작업 단계, 구현 내용, 실행·검증 결과와 합의 필요 사항.
+- [실제 AI 통합 테스트](https://github.com/seuliii/moneymate/wiki/실제-AI-통합-테스트): C# 웹과 Python 분석 서비스를 Gemini로 함께 실행하는 방법과 확인할 점.
 
 ## 현재 상태
 
